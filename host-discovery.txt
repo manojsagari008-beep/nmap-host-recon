@@ -1,0 +1,4 @@
+# Nmap 7.993 scan initiated Thu Dec 31 18:23:45 2026 as: /usr/lib/nmap/nmap --privileged -sn -oN results/host-discovery.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up.
+# Nmap done at Thu Dec 31 18:23:45 2026 -- 1 IP address (1 host up) scanned in 0.00 seconds
